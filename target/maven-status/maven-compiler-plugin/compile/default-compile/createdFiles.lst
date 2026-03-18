@@ -1,0 +1,6 @@
+itson\amazonjpa\model\PedidoProducto.class
+itson\amazonjpa\model\Producto.class
+itson\amazonjpa\model\Pedido.class
+itson\amazonjpa\model\Cliente.class
+itson\amazonjpa\util\JPAUtil.class
+itson\amazonjpa\AmazonJPA.class
